@@ -1,80 +1,171 @@
 <h1 align="center">Hi 👋, I'm K S Bhavana</h1>
-<h3 align="center">Computer Science Engineering Student | Java Full Stack Developer</h3>
 
-## 👩‍💻 About Me
+<h3 align="center">
+💻 Java Full Stack Developer | 🎓 CSE Student | 🚀 Aspiring Software Engineer
+</h3>
 
-- 🎓 B.E. Computer Science Engineering Student
-- 🌱 Currently learning Spring Boot, React.js & DevOps
-- 💻 Passionate about Java Full Stack Development
-- 🚀 Interested in Web Development and Machine Learning
-- 📍 Karnataka, India
-- 📫 Reach me on GitHub: https://github.com/Bhanaks
-
-## 🚀 Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,react,spring,mysql,git,github,vscode,docker,aws" />
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Java+Full+Stack+Developer;Spring+Boot+%7C+React+Developer;Always+Learning+New+Technologies" />
 </p>
 
-## 📚 Programming Languages
+# 👩‍💻 About Me
 
-- Java
-- Python
-- C
-- C++
-- JavaScript
+🎓 Computer Science Engineering Student
 
-## 🛠️ Developer Tools
+💻 Passionate Java Full Stack Developer
 
-- VS Code
-- Git
-- GitHub
-- Docker
-- MySQL
+🌱 Currently Learning Spring Boot, React.js, Docker & AWS
 
-## 🌟 Featured Projects
+🚀 Interested in Software Development, Web Development & Machine Learning
 
-### 📝 Digital Notice Board
-- College notice management system
-- HTML, CSS, JavaScript
-
-### 🧑‍🎓 Quiz System
-- Online quiz web application
-- Advance Java
-
-### 🏫 College Digital Notice Board
-- Web-based notice board
-- HTML, CSS, JavaScript
-
-## 📜 Certifications
-
-- ✅ Java Full Stack
-- ✅ Spring Boot
-- ✅ Python Programming
-- ✅ Git & GitHub
+📍 Karnataka, India
 
 
-## 📊 GitHub Stats
+# 🚀 Technologies I Work With
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,python,c,cpp,mysql,git,github,docker,aws,vscode" />
+</p>
+
+# 📚 Programming Languages
+
+☕ Java
+
+🐍 Python
+
+💙 C
+
+💜 C++
+
+💛 JavaScript
+
+
+
+# 💻 Frontend
+
+• HTML5
+
+• CSS3
+
+• JavaScript
+
+• React.js
+
+
+# ⚙ Backend
+
+• Java
+
+• Spring Boot
+
+• REST APIs
+
+# 🗄 Database
+
+• MySQL
+
+# ☁ Cloud & DevOps
+
+• Docker
+
+• Git
+
+• GitHub
+
+• AWS Basics
+
+# 🛠 Developer Tools
+
+• VS Code
+
+• IntelliJ IDEA
+
+• Eclipse
+
+• GitHub Desktop
+
+
+# 🌟 Featured Projects
+
+## 📢 Digital Notice Board
+
+✔ College Notice Management System
+
+✔ HTML, CSS, JavaScript
+
+
+
+## 📝 Quiz System
+
+✔ Online Quiz Application
+
+✔ Java Project
+
+
+
+## 🏫 College Digital Notice Board
+
+✔ Responsive Web Application
+
+✔ JavaScript
+
+
+## 🤖 Machine Learning Project
+
+✔ Python
+
+✔ Scikit-Learn
+
+
+# 🎓 Education
+
+🎓 B.E Computer Science Engineering
+
+📍 VTU
+
+
+
+# 📜 Certifications
+
+✅ Java Full Stack Development
+
+✅ Spring Boot
+
+✅ Python Programming
+
+✅ Git & GitHub
+
+✅ AWS Fundamentals
+
+
+# 📊 GitHub Analytics
 
 ![](https://github-readme-stats.vercel.app/api?username=Bhanaks&show_icons=true&theme=tokyonight)
 
-
-## 📈 Most Used Languages
+![](https://github-readme-streak-stats.herokuapp.com/?user=Bhanaks&theme=tokyonight)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanaks&layout=compact&theme=tokyonight)
 
-## 🔥 GitHub Streak
 
-![](https://streak-stats.demolab.com?user=Bhanaks&theme=tokyonight)
-
-## 📉 Contribution Graph
+# 📈 Contribution Graph
 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=Bhanaks&theme=tokyo-night)
 
 
-## 🤝 Connect With Me
 
-💻 GitHub: https://github.com/Bhanaks
+# 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=Bhanaks&theme=onedark&row=1&column=6)
 
 
-⭐ Thank you for visiting my profile!
+
+# 📫 Connect With Me
+
+💻 GitHub:
+https://github.com/Bhanaks
+
+
+
+<h3 align="center">
+⭐ Thank you for visiting my profile ⭐
+</h3>
