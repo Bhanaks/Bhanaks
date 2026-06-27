@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Bhavana K S</h1>
+<h1 align="center">Hi 👋, I'm K S Bhavana</h1>
 <h3 align="center">Computer Science Engineering Student | Java Full Stack Developer</h3>
 
 ## 👩‍💻 About Me
